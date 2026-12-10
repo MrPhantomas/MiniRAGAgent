@@ -1,0 +1,22 @@
+# Core
+numpy
+pydantic>=2.0
+openai>=1.30
+pymupdf
+
+# RAG
+sentence-transformers>=3.0
+faiss-cpu
+rank-bm25
+FlagEmbedding
+torch  # install CUDA build: pip install torch --index-url https://download.pytorch.org/whl/cu124
+
+# Agent (LangGraph)
+langgraph>=0.2
+langchain-openai
+langgraph-checkpoint-sqlite
+
+# OCR (choose one engine)
+paddleocr          # PaddleOCR 2.x/3.x; on Windows 3.x may need paddlepaddle==2.6.2
+paddlepaddle
+rapidocr_onnxruntime   # alternative: PP-OCR models on ONNX, no paddle required

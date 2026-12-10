@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Regenerable artifacts
+data/03_index/embeddings.npy
+data/03_index/faiss.index
+data/agent_state.db
+data/bookings.json
+
+# Logs (keep reports, drop runtime logs)
+logs/agent_log.jsonl
+logs/kr270_ocr_raw.json
+logs/kr270_partial.jsonl
+
+# Source PDFs / photos (copyright / personal data: download from cr.minzdrav.gov.ru)
+data/00_source_pdfs/*.pdf
+data/00_source_scans/*.pdf
+data/00_source_photos/*
+!data/00_source_photos/.gitkeep
+
+# OS / IDE
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

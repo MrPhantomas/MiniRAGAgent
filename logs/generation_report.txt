@@ -1,0 +1,26 @@
+GENERATION EXAM — 63 questions, model=qwen2.5:7b-instruct, top_k=4
+
+n_questions                  63
+faithfulness_avg             0.994
+relevance_avg                0.991
+citation_validity_avg        0.878
+has_citations_rate           0.643
+numbers_hit_avg              0.816
+false_refusal_rate           0.018
+ooc_correct_refusal_rate     0.833
+ooc_total                    6
+seconds                      398.8
+
+OOC detail:
+  age_002      refused=False pre_refused=False
+  ooc_001      refused=True pre_refused=False
+  ooc_002      refused=True pre_refused=True
+  ooc_003      refused=True pre_refused=False
+  ooc_004      refused=True pre_refused=True
+  ooc_005      refused=True pre_refused=True
+
+FALSE REFUSALS (answer exists in corpus but model refused):
+  add_kr531_04
+
+LOW FAITHFULNESS (<0.7) — review manually:
+  add_kr531_07           faith=0.67

@@ -1,0 +1,156 @@
+[
+  {
+    "file": "КР1021.pdf",
+    "doc_id": "kr1021",
+    "title": "Кариес зубов",
+    "pages": 44,
+    "raw_chars": 113017,
+    "segments": 197,
+    "segment_chars_avg": 579,
+    "chars_per_page": 2569,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР1034.pdf",
+    "doc_id": "kr1034",
+    "title": "Травма зубов",
+    "pages": 46,
+    "raw_chars": 82061,
+    "segments": 132,
+    "segment_chars_avg": 621,
+    "chars_per_page": 1784,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР270.pdf",
+    "doc_id": "kr270",
+    "title": "Тиреотоксикоз с диффузным зобом (болезнь Грейвса), узловым/многоузловым зобом",
+    "pages": 68,
+    "raw_chars": 0,
+    "segments": 0,
+    "segment_chars_avg": 0,
+    "chars_per_page": 0,
+    "suspected_scan": true
+  },
+  {
+    "file": "КР277.pdf",
+    "doc_id": "kr277",
+    "title": "Язвенная болезнь",
+    "pages": 107,
+    "raw_chars": 221785,
+    "segments": 287,
+    "segment_chars_avg": 776,
+    "chars_per_page": 2073,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР290.pdf",
+    "doc_id": "kr290",
+    "title": "Сахарный диабет 2 типа у взрослых",
+    "pages": 251,
+    "raw_chars": 483864,
+    "segments": 354,
+    "segment_chars_avg": 1375,
+    "chars_per_page": 1928,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР295.pdf",
+    "doc_id": "kr295",
+    "title": "Мигрень",
+    "pages": 92,
+    "raw_chars": 174923,
+    "segments": 113,
+    "segment_chars_avg": 1550,
+    "chars_per_page": 1901,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР359.pdf",
+    "doc_id": "kr359",
+    "title": "Бронхиальная астма",
+    "pages": 203,
+    "raw_chars": 406847,
+    "segments": 382,
+    "segment_chars_avg": 1075,
+    "chars_per_page": 2004,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР382.pdf",
+    "doc_id": "kr382",
+    "title": "Фибрилляция и трепетание предсердий",
+    "pages": 244,
+    "raw_chars": 462297,
+    "segments": 404,
+    "segment_chars_avg": 1156,
+    "chars_per_page": 1895,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР469.pdf",
+    "doc_id": "kr469",
+    "title": "Хроническая болезнь почек (ХБП)",
+    "pages": 242,
+    "raw_chars": 505190,
+    "segments": 399,
+    "segment_chars_avg": 1281,
+    "chars_per_page": 2088,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР531.pdf",
+    "doc_id": "kr531",
+    "title": "Гипотиреоз",
+    "pages": 35,
+    "raw_chars": 64771,
+    "segments": 134,
+    "segment_chars_avg": 486,
+    "chars_per_page": 1851,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР62.pdf",
+    "doc_id": "kr62",
+    "title": "Артериальная гипертензия у взрослых",
+    "pages": 220,
+    "raw_chars": 432739,
+    "segments": 297,
+    "segment_chars_avg": 1472,
+    "chars_per_page": 1967,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР669.pdf",
+    "doc_id": "kr669",
+    "title": "Железодефицитная анемия",
+    "pages": 56,
+    "raw_chars": 106859,
+    "segments": 217,
+    "segment_chars_avg": 493,
+    "chars_per_page": 1908,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР752.pdf",
+    "doc_id": "kr752",
+    "title": "Нарушения липидного обмена",
+    "pages": 103,
+    "raw_chars": 192699,
+    "segments": 238,
+    "segment_chars_avg": 811,
+    "chars_per_page": 1871,
+    "suspected_scan": false
+  },
+  {
+    "file": "КР936.pdf",
+    "doc_id": "kr936",
+    "title": "Идиопатическая подагра",
+    "pages": 103,
+    "raw_chars": 191380,
+    "segments": 247,
+    "segment_chars_avg": 779,
+    "chars_per_page": 1858,
+    "suspected_scan": false
+  }
+]

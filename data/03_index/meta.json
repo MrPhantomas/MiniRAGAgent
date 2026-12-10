@@ -1,0 +1,12 @@
+{
+  "model": "BAAI/bge-m3",
+  "dim": 1024,
+  "n_chunks": 3859,
+  "chunk_size_chars": 1200,
+  "chunk_overlap_chars": 150,
+  "excluded_docs": [
+    "kr270"
+  ],
+  "junk_segments_filtered": 1171,
+  "index_type": "IndexFlatIP"
+}
